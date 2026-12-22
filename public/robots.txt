@@ -1,0 +1,6 @@
+```txt
+User-agent: *
+Allow: /
+
+Sitemap: https://braidsbyrose.vercel.app/sitemap.xml
+```
